@@ -5,8 +5,6 @@ const AllPhotoPage = async() => {
     const res = await fetch('https://nixgen-conceptual-7.vercel.app/data.json')
     const photos = await res.json();
 
-
-
     return (
         <div>
           <h2 className='text-2xl font-bold m-4'>All Photos</h2>

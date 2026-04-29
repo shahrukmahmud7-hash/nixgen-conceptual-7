@@ -1,5 +1,6 @@
 import { Separator } from '@heroui/react';
 import Image from 'next/image';
+import Link from 'next/link';
 import React from 'react';
 import { FaHeart } from 'react-icons/fa';
 import { LuSeparatorHorizontal } from 'react-icons/lu';
@@ -30,7 +31,9 @@ const PhotoCard = ({ photo }) => {
         <p>{photo.downloads}</p>
     </div>
      </div>
+      <Link href={`/all-photo/${photo.id}`}>
       <button className='btn w-full rounded-full '>View</button>
+      </Link>
 </div>
     );
 };
